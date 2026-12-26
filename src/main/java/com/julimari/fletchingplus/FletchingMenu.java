@@ -106,6 +106,7 @@ public class FletchingMenu extends AbstractContainerMenu {
     public static final int SPLASH_POTION_LIMIT = 10;
     public static final int LINGERING_POTION_LIMIT = 15;
     public static final int MUNDANE_POTION_LIMIT = 64;
+    public static final int STATUS_SUCCESS_XP_SPENT = 5;
 
     // Menu slot indices, not indices inside each SimpleContainer.
     private static final int INPUT_START = 0;
@@ -539,8 +540,18 @@ public class FletchingMenu extends AbstractContainerMenu {
                 placement.slot().setByPlayer(placement.stack());
             }
 
-            // Experience is deliberately not consumed.
-            enchantStatus.set(STATUS_SUCCESS);
+            // Each successful transaction has a 50% chance
+            // of consuming one experience level.
+            boolean lostLevel = level.getRandom().nextBoolean();
+
+            if (lostLevel) {
+                player.giveExperienceLevels(-1);
+            }
+
+            enchantStatus.set(lostLevel
+                    ? STATUS_SUCCESS_XP_SPENT
+                    : STATUS_SUCCESS);
+
             broadcastChanges();
         });
         return true;

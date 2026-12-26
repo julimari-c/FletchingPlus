@@ -336,16 +336,33 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
                 false);
 
         String statusKey = switch (menu.getEnchantStatus()) {
-            case FletchingMenu.STATUS_SUCCESS -> "gui.fletching.enchant.status.success";
-            case FletchingMenu.STATUS_NO_ROOM -> "gui.fletching.enchant.status.no_room";
-            case FletchingMenu.STATUS_REQUIREMENTS -> "gui.fletching.enchant.status.requirements";
-            case FletchingMenu.STATUS_MISSING_ENCHANTMENT -> "gui.fletching.enchant.status.missing";
+            case FletchingMenu.STATUS_SUCCESS ->
+                    "gui.fletching.enchant.status.success";
+
+            case FletchingMenu.STATUS_SUCCESS_XP_SPENT ->
+                    "gui.fletching.enchant.status.success_xp";
+
+            case FletchingMenu.STATUS_NO_ROOM ->
+                    "gui.fletching.enchant.status.no_room";
+
+            case FletchingMenu.STATUS_REQUIREMENTS ->
+                    "gui.fletching.enchant.status.requirements";
+
+            case FletchingMenu.STATUS_MISSING_ENCHANTMENT ->
+                    "gui.fletching.enchant.status.missing";
+
             default -> null;
         };
+
         if (statusKey != null) {
-            g.text(font, Component.translatable(statusKey), x + 131, y + 123,
+            boolean success =
                     menu.getEnchantStatus() == FletchingMenu.STATUS_SUCCESS
-                            ? 0xFF9ACA70 : 0xFFE58A8A, false);
+                            || menu.getEnchantStatus() == FletchingMenu.STATUS_SUCCESS_XP_SPENT;
+
+            g.text(font, Component.translatable(statusKey),
+                    x + 131, y + 123,
+                    success ? 0xFF9ACA70 : 0xFFE58A8A,
+                    false);
         }
     }
 
