@@ -16,7 +16,7 @@ and in-game validation were directed by JüliMari.
 
 Git version tracking began after the initial development and testing.
 
-## December 26, 2026 — Balancing Feedback
+## December 26, 2026: Balancing Feedback
 
 Community feedback identified a potential Infinity interaction
 and opportunities to improve enchantment and tipping balance.
