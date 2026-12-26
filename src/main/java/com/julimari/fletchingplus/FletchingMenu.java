@@ -540,9 +540,9 @@ public class FletchingMenu extends AbstractContainerMenu {
                 placement.slot().setByPlayer(placement.stack());
             }
 
-            // Each successful transaction has a 50% chance
+            // Each successful transaction has a 25% chance
             // of consuming one experience level.
-            boolean lostLevel = level.getRandom().nextBoolean();
+            boolean lostLevel = level.getRandom().nextInt(4) == 0;
 
             if (lostLevel) {
                 player.giveExperienceLevels(-1);
