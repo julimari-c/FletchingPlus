@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "com.julimari.fletchingplus.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"ArrowCombatMixin",
+		"WealthyExperienceMixin",
+		"DragonWealthyExperienceMixin",
+		"GrindstoneMenuMixin",
+		"GrindstoneExperienceMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

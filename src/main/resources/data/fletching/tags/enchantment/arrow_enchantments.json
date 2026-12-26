@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "fletching:piercing",
+    "fletching:reclamation",
+    "fletching:reinforced",
+    "fletching:aerodynamic",
+    "fletching:incendiary",
+    "fletching:wealthy",
+    "fletching:weighted",
+    "fletching:infused"
+  ]
+}

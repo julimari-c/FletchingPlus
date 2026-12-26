@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "fletching",
+	"version": "${version}",
+	"name": "Fletching+",
+	"description": "Gives the fletching table a practical purpose with improved arrow crafting, potion tipping, and eight arrow enchantments.",
+	"authors": [
+		"JüliMari"
+	],
+	"license": "LicenseRef-FletchingPlus-1.0",
+	"icon": "assets/fletching/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.julimari.fletchingplus.Fletching"
+		],
+		"client": [
+			"com.julimari.fletchingplus.client.FletchingClient"
+		]
+	},
+	"mixins": [
+		"fletching.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
+

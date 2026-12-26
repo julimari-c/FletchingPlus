@@ -1,0 +1,133 @@
+Fletching+ Source-Available License, Version 1.0
+Copyright (c) 2026 JüliMari, to the extent of the rights held.
+License identifier: LicenseRef-FletchingPlus-1.0
+
+1. Scope
+
+This license applies to the original portions of Fletching+ for which
+JüliMari has the legal right to grant permission, including applicable
+source code, compiled code, and original assets (the "Mod"). It does not
+claim ownership of Minecraft, Fabric, third-party material, or material
+that is not subject to the licensor's intellectual property rights.
+Separately licensed components remain governed by their own terms.
+
+2. Free use, study, and private modification
+
+You may download, install, run, and make copies of the Mod for personal,
+educational, research, and other noncommercial purposes. You may study
+its source code and modify it for your own private, noncommercial use
+and experimentation. Except as permitted in Sections 4 and 5, this
+permission does not include distributing modified copies to other people.
+
+You may use the Mod on a multiplayer server that is operated without
+monetization. Paying a hosting provider for the ordinary cost of
+running such a server does not, by itself, constitute server monetization
+under this license.
+
+3. Free modpacks and coverage
+
+You may include an unmodified, official release of the Mod in a modpack
+that is freely available to everyone, without a purchase, subscription,
+donation, or other payment being required to obtain the Mod or the
+modpack. You may also reference or link to an official distribution of
+the Mod. Ordinary advertising on a free modpack's hosting platform does
+not, by itself, violate this permission. This permission does not allow
+you to collect creator rewards, revenue shares, or similar payouts from a
+modpack that includes the Mod, including those offered by Modrinth or
+CurseForge. You must comply with the attribution and notice requirements
+in Section 7.
+
+You may create, publish, and monetize videos, livestreams, reviews,
+tutorials, and similar media that demonstrate or discuss the Mod, as
+long as this does not involve selling or paywalling copies of the Mod
+or the operation of a monetized server using the Mod. This permission
+does not grant rights to Minecraft or any other third-party content.
+
+4. Private modpacks
+
+You may share a modpack containing the Mod, modified or unmodified,
+privately with friends, free of charge. A private modpack must not be
+publicly posted, listed, or offered for download. No one may publish a
+modified version of the Mod, or claim to have made the Mod. The
+attribution and notice requirements in Section 7 apply, and modified
+copies must be clearly identified as modified. Recipients are bound by
+this license.
+
+5. Contributions
+
+You may create a public fork of an official source repository of the Mod,
+and modify it, only to prepare and submit changes to the licensor. A fork
+must retain this license and all notices, and must not be used to
+distribute builds or releases of the Mod.
+
+By submitting a contribution, you confirm that you have the right to
+submit it, and you grant the licensor a perpetual, worldwide,
+royalty-free, irrevocable license to use, modify, distribute, and
+relicense it as part of the Mod. You keep any copyright you hold in your
+contribution. The licensor is not required to accept any contribution.
+
+6. Restrictions
+
+Except as expressly permitted by this license or by separate written
+permission from the licensor, you may not:
+
+(a) sell, rent, license for a fee, or place the Mod, its source code,
+    or modified versions behind a paywall;
+
+(b) use the Mod on a server whose operation is monetized by its
+    operator, including servers accepting donations or tips, charging
+    for access, selling ranks, items, or perks, or receiving other
+    revenue in connection with the server, even if revenue is intended
+    only to cover operating costs;
+
+(c) distribute modified versions, forks containing the Mod's protected
+    code or assets, or unofficial standalone copies of the Mod;
+
+(d) use the Mod for other commercial purposes not expressly permitted
+    above; or
+
+(e) remove copyright or license notices, misrepresent the authorship
+    of the Mod, or imply endorsement or affiliation without permission.
+
+This license does not restrict independently developed software,
+general ideas, or methods of operation that are not protected by the
+licensor's intellectual property rights.
+
+7. Attribution and notices
+
+When exercising a distribution permission in Section 3 or 4, identify
+the Mod as "Fletching+" by "JüliMari", retain this license and all
+applicable copyright and third-party notices, and provide a link to
+the official release page when one is available. Where practical,
+credit the Mod when demonstrating or discussing it in media.
+
+8. Third-party material and other rights
+
+Fletching+ was developed using the Fabric example mod template and
+AI-assisted programming. Any portions inherited under CC0-1.0 remain
+available under that public-domain dedication:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+This license does not revoke existing third-party permissions or
+limit any rights that applicable law independently grants, including
+fair use where applicable. Minecraft and its content remain subject
+to Mojang's and Microsoft's applicable terms.
+
+9. Termination
+
+Permission under this license ends if you violate its conditions.
+The licensor may separately restore permission in writing.
+
+10. Disclaimer
+
+To the extent permitted by applicable law, the Mod is provided as is,
+without warranties of any kind, express or implied. The licensor is
+not liable for loss or damages arising from use of the Mod, except
+where liability cannot lawfully be excluded.
+
+All rights held by the licensor and not expressly granted are reserved.
+
+11. Contact
+
+Requests for permission may be sent to JüliMari through the official contact
+channels listed on the Fletching+ project page.
