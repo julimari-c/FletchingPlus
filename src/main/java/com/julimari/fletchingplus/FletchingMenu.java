@@ -102,9 +102,9 @@ public class FletchingMenu extends AbstractContainerMenu {
         }
     }
 
-    public static final int REGULAR_POTION_LIMIT = 8;
-    public static final int SPLASH_POTION_LIMIT = 12;
-    public static final int LINGERING_POTION_LIMIT = 20;
+    public static final int REGULAR_POTION_LIMIT = 6;
+    public static final int SPLASH_POTION_LIMIT = 10;
+    public static final int LINGERING_POTION_LIMIT = 15;
     public static final int MUNDANE_POTION_LIMIT = 64;
 
     // Menu slot indices, not indices inside each SimpleContainer.
