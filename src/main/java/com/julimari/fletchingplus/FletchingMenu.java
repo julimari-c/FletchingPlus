@@ -69,13 +69,13 @@ public class FletchingMenu extends AbstractContainerMenu {
 
     // This order matches the two-column layout, left to right on each row.
     public enum ArrowEnchantment {
-        PIERCING("piercing", 1),
-        RECLAMATION("reclamation", 1),
-        REINFORCED("reinforced", 1),
-        AERODYNAMIC("aerodynamic", 2),
-        INCENDIARY("incendiary", 1),
-        WEALTHY("wealthy", 2),
-        WEIGHTED("weighted", 1),
+        PIERCING("piercing", 2),
+        RECLAMATION("reclamation", 2),
+        REINFORCED("reinforced", 2),
+        AERODYNAMIC("aerodynamic", 3),
+        INCENDIARY("incendiary", 2),
+        WEALTHY("wealthy", 3),
+        WEIGHTED("weighted", 2),
         INFUSED("infused", 3);
 
         private final String id;
