@@ -26,7 +26,7 @@
   "enchantment.fletching.piercing": "Piercing",
   "gui.fletching.enchant.description.piercing": "Penetrates up to three enemies in a straight line.",
   "enchantment.fletching.reclamation": "Reclamation",
-  "gui.fletching.enchant.description.reclamation": "25% chance of returning to your inventory after hitting an entity or the ground.",
+  "gui.fletching.enchant.description.reclamation": "Grants a randomized 35–50% chance of returning to your inventory after hitting an entity or the ground.",
   "enchantment.fletching.reinforced": "Reinforced",
   "gui.fletching.enchant.description.reinforced": "Deals 25% more damage.",
   "enchantment.fletching.aerodynamic": "Aerodynamic",

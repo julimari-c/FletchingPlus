@@ -233,8 +233,14 @@ public abstract class ArrowCombatMixin extends Projectile {
 
         ItemStack ammunition = projectile.getPickupItemStackOrigin();
         if (ammunition.isEmpty()
-                || ammunition.get(DataComponents.INTANGIBLE_PROJECTILE) != null
-                || projectile.getRandom().nextFloat() >= 0.25F) {
+                || ammunition.get(DataComponents.INTANGIBLE_PROJECTILE) != null) {
+            return false;
+        }
+
+        // Randomly select a recovery probability from 35% to 50%.
+        int recoveryChance = 35 + projectile.getRandom().nextInt(16);
+
+        if (projectile.getRandom().nextInt(100) >= recoveryChance) {
             return false;
         }
 
