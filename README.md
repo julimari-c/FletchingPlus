@@ -95,3 +95,13 @@ for the terms governing use, modification, and distribution.
 ## Development
 
 See [DEVLOG.md](DEVLOG.md) for development history.
+
+## Quick Compatibility List
+
+- **JEI:** Compatible.
+- **Archers (RPG Series):** Compatible.
+- **Bows Are Better:** Compatible with minor enchantment conflicts.
+- **Arrow+:** Compatible; custom ammunition integration unsupported.
+- **Archery Revamped:** Incompatible.
+
+Feel free to check [DEVLOG.md](DEVLOG.md) if you would like to see how I conducted compatibility tests for each mod. Visit [Issues](https://github.com/julimari-c/FletchingPlus/issues) to request further testing or if you really want Fletching+ to be compatible with an incompatible mod!
