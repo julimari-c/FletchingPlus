@@ -184,3 +184,69 @@ failures have not been confirmed. Dedicated compatibility
 may be investigated in future development, once again, if enough people want it!
 
 No code changes were made.
+
+### Dedicated Server and Multiplayer Validation
+
+**All tests passed.**
+
+#### Testing Environment
+
+- Minecraft Java Edition 26.3
+- Dedicated Fabric server
+- Heavily modded environment containing over 100 mods
+- Two simultaneously connected players
+- Host GPU: NVIDIA GeForce RTX 5060 Ti
+- Host system memory: 32 GB RAM
+- Identical Fletching+ builds installed on both clients and the server
+
+#### Connectivity and Stability
+
+- Both players successfully connected without mod-related errors.
+- No crashes attributable to Fletching+ were observed throughout testing.
+
+#### Multiplayer Inventory Management
+
+- Both players successfully accessed the same physical fletching table simultaneously.
+- Independent crafting inventories were maintained without interference between players.
+- Switching between the assembly/tipping and enchantment interfaces preserved ingredients.
+- Unused ingredients were safely returned upon closing the interface, disconnecting, or destruction of the fletching table.
+- Standard clicking and shift-clicking functioned correctly.
+- No item loss or duplication was observed.
+
+#### Crafting and Enchantment Economy
+
+- Arrow assembly, potion tipping capacities (6/10/15), charcoal consumption, glass bottle returns, and mundane cleansing functioned correctly.
+- The level 30 experience requirement and revised per-arrow lapis costs were enforced.
+- Randomized experience level deduction functioned as intended.
+- Grindstone disenchanting preserved existing potion effects.
+
+#### Combat and Projectile Mechanics
+
+All eight arrow enchantments were successfully tested:
+
+- Piercing
+- Reinforced
+- Incendiary
+- Weighted
+- Reclamation
+- Aerodynamic
+- Infused
+- Wealthy
+
+Additional validation confirmed that:
+
+- Infused arrows successfully applied two distinct potion effects.
+- Infinity did not prevent enchanted arrows from being consumed, while ordinary arrows retained vanilla Infinity behavior.
+- Reclamation returned ammunition exclusively to the appropriate shooter without observed duplication.
+- Enchanted arrows functioned in player-versus-player combat.
+
+#### Data Persistence
+
+- Tipped and enchanted arrows retained their properties after player disconnection and reconnection.
+- Arrow properties persisted after a complete dedicated server shutdown and restart.
+
+#### Conclusion
+
+Fletching+ successfully completed dedicated server and multiplayer validation in the tested modded environment. No Fletching+-related crashes, item loss, duplication, or unexpected behavior were observed during this testing session.
+
+Independent fletching table inventories will remain the intended behavior for version 1.0.0. Shared and persistent workstation inventories may be considered for a future update.
