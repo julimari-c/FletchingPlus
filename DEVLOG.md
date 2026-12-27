@@ -45,7 +45,7 @@ as removed enchantments are not restored upon reinstallation.
 
 ### JEI Compatibility Testing
 
-Tested Fletching+ alongside Just Enough Items (JEI)
+Tested Fletching+ alongside [Just Enough Items (JEI)](https://modrinth.com/mod/jei/version/Zebwcvua)
 on Minecraft 26.3 with Fabric.
 
 - Successful game launch without crashes.
@@ -59,7 +59,7 @@ Dedicated JEI recipe integration is not currently implemented.
 
 ### Archers (RPG Series) Compatibility Testing
 
-Tested Fletching+ alongside Archers (RPG Series)
+Tested Fletching+ alongside [Archers (RPG Series)](https://modrinth.com/mod/archers?loader=fabric&version=26.3)
 on Minecraft 26.3 with Fabric.
 
 - Custom bows and crossbows function with Fletching+ arrows.
@@ -72,3 +72,51 @@ on Minecraft 26.3 with Fabric.
 - No crashes or ammunition duplication observed.
 
 All tests passed. No compatibility patches were necessary.
+
+## 2026-12-27
+### Bows Are Better Compatibility Testing
+
+Tested Fletching+ alongside [Bows Are Better](https://modrinth.com/mod/bows-are-better?version=26.3&loader=fabric) on Minecraft 26.3
+with Fabric, focusing on interactions between both mods'
+enchantments, projectile mechanics, and ammunition consumption.
+
+#### Successful Tests
+
+- Volley III + Reclamation: Functions as intended.
+  No ammunition duplication was observed.
+- Homing II + Aerodynamic: Functions as intended. At very short
+  distances, arrows may adjust their trajectory too late to hit
+  the target. This may be expected behavior of Homing.
+- Volley III + Infinity + Reinforced: Enchanted ammunition
+  is consumed correctly.
+- Infinity + Reclamation: Functions as intended.
+- Unenchanted bow + Reclamation: Functions as intended.
+
+#### Observed Compatibility Limitations
+
+- Ricochet III + Reclamation:
+  Reclamation occasionally activates after an apparent second
+  bounce rather than the third. It is unclear whether this is
+  caused by Ricochet's mechanics or closely spaced consecutive
+  impacts. No ammunition duplication was observed.
+
+- Frostbite II + Incendiary:
+  The two enchantment effects are incompatible. This may be
+  consistent with Frostbite's fire-extinguishing mechanics.
+
+- Volley III + Infinity + Reclamation:
+  Combining all three enchantments prevents Reclamation from
+  activating. Reclamation works independently with either
+  Volley III or Infinity. Ammunition is still consumed correctly.
+
+#### Conclusion
+
+Bows Are Better was found to be compatible with Fletching+,
+with documented limitations involving specific enchantment
+combinations.
+
+No ammunition duplication or Infinity exploits were observed
+during testing. The identified limitations may be investigated
+in future development.
+
+No code changes were made.
