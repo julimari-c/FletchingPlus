@@ -1,6 +1,6 @@
 # Fletching+ Development Log
 
-## November 25–December 26, 2026: Initial Development
+## 2026-11-25 - 2026-12-26: Initial Development
 
 - Designed the original mod concept and interface layouts.
 - Implemented interactive fletching tables, arrow assembly,
@@ -16,8 +16,27 @@ and in-game validation were directed by JüliMari.
 
 Git version tracking began after the initial development and testing.
 
-## December 26, 2026: Balancing Feedback
+## 2026-12-26: Balancing Feedback
 
 Community feedback identified a potential Infinity interaction
 and opportunities to improve enchantment and tipping balance.
 Further changes will be tracked individually through Git commits.
+
+## 2026-12-26: Mod Removal and Reinstallation Testing
+
+Tested the removal and reinstallation of Fletching+ in a copied
+Minecraft world using the compiled mod JAR.
+
+### Results
+- Minecraft correctly displayed a missing content warning.
+- The world loaded successfully after confirming the warning.
+- Fletching+ enchantments were removed from existing arrows.
+- Arrow items and stack quantities were preserved.
+- Potion effects, including dual effects, were retained.
+- The fletching table reverted to vanilla behavior.
+- Reinstalling Fletching+ restored its functionality.
+
+All tests passed. No code changes were necessary.
+
+Players should back up their worlds before uninstalling Fletching+,
+as removed enchantments are not restored upon reinstallation.
