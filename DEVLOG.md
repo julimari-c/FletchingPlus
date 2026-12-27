@@ -56,3 +56,19 @@ on Minecraft 26.3 with Fabric.
 
 All tests passed. No code changes were necessary.
 Dedicated JEI recipe integration is not currently implemented.
+
+### Archers (RPG Series) Compatibility Testing
+
+Tested Fletching+ alongside Archers (RPG Series)
+on Minecraft 26.3 with Fabric.
+
+- Custom bows and crossbows function with Fletching+ arrows.
+- All eight arrow enchantments function as intended.
+- Potion tipping and dual effects remain functional.
+- Auto-Fire Hook works with enchanted arrows.
+- Infinity exploit prevention works with bows and crossbows.
+- Reclamation works during continuous firing.
+- Barrage ability tested successfully.
+- No crashes or ammunition duplication observed.
+
+All tests passed. No compatibility patches were necessary.
