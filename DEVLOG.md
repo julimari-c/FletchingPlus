@@ -250,3 +250,9 @@ Additional validation confirmed that:
 Fletching+ successfully completed dedicated server and multiplayer validation in the tested modded environment. No Fletching+-related crashes, item loss, duplication, or unexpected behavior were observed during this testing session.
 
 Independent fletching table inventories will remain the intended behavior for version 1.0.0. Shared and persistent workstation inventories may be considered for a future update.
+
+### Additional Combat Observations
+
+During multiplayer combat demonstrations, poison-tipped arrows were found to be ineffective against several hostile mobs with inherent poison immunity, which is consistent with vanilla Minecraft and is not considered a defect in Fletching+.
+
+Introducing a balanced method for enchanted arrows to bypass certain potion immunities may be considered in a future update to further reward the player, though vanilla poison immunity will remain unchanged for version 1.0.0.
