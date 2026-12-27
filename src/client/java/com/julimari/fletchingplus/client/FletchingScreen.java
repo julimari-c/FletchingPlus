@@ -137,7 +137,7 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
         drawEmblem(graphics, "tipped_arrow_base",
                 Items.TIPPED_ARROW, x + 108, y + 111);
         drawPlus(graphics, x + 140, y + 119);
-        drawEmblem(graphics, "potion",
+        drawEmblem(graphics, "mundane_potion",
                 Items.POTION, x + 158, y + 111);
         graphics.text(font, Component.translatable("gui.fletching.mundane"),
                 x + 180, y + 116, TEXT, false);
@@ -568,8 +568,12 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
 
     // Generate muted item emblems from the installed resources.
     private List<PixelRun> loadEmblem(String name) {
+        String textureName = name.equals("mundane_potion")
+                ? "potion"
+                : name;
+
         Identifier id = Identifier.fromNamespaceAndPath(
-                "minecraft", "textures/item/" + name + ".png");
+                "minecraft", "textures/item/" + textureName + ".png");
 
         var resource = minecraft.getResourceManager().getResource(id);
 
@@ -593,12 +597,19 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
             // Restore the colored potion liquid.
             if (name.equals("potion")
                     || name.equals("splash_potion")
-                    || name.equals("lingering_potion")) {
+                    || name.equals("lingering_potion")
+                    || name.equals("mundane_potion")) {
+
+                int potionColor = new PotionContents(
+                        name.equals("mundane_potion")
+                                ? Potions.WATER
+                                : Potions.HEALING
+                ).getColor();
 
                 image = addTintedLayer(
                         image,
                         "potion_overlay",
-                        new PotionContents(Potions.HEALING).getColor()
+                        potionColor
                 );
             }
 
