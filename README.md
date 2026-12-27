@@ -42,7 +42,7 @@ Using lapis lazuli (just like with the enchanting table), you can enchant your a
 * **Reclamation** (2 lapis/arrow): 35-50% chance of arrow Loyalty, no matter where it ends up.
 * **Aerodynamic** (3 lapis/arrow): Gets rid of arrow drag and gravity, like firing a bullet.
 * **Wealthy** (3 lapis/arrow): Increases experience points dropped by mobs by 50%.
-* **Infused** (3 lapis/arrow): Unlocks another potion effect, distinct from any current effect (if applicable). **Does not work with ThickPotions or Potions of the Turtle Master.**
+* **Infused** (3 lapis/arrow): Unlocks another potion effect, distinct from any current effect (if applicable). **Does not work with Thick Potions or Potions of the Turtle Master.**
 
 The amount of arrows that can be enchanted at once depends on the grand total of lapis required and the desired amount of arrows to be enchanted. Enchantment is only possible for players with an XP level of at least 30, and each time you enchant your arrows, there's a 25% chance of losing an XP level... so enchant carefully!
 
