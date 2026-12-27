@@ -4,7 +4,6 @@
 </p>
 
 # Fletching+: Expanding Minecraft Archery
-***
 
 ## Introduction
 
@@ -13,7 +12,6 @@ Introducing Fletching+, a much-needed arrow expansion that moves past the vanill
 I'm JüliMari, a Minecraft player of 13+ years that would rather reserve close-range combat for last-resort measures. I created this mod to breathe new life into Minecraft's archery, introducing a more efficient crafting method, tipping procedure, and arrow enchanting. This is more of an expansion mod than it is an overhaul mod, which is appropriate for me (this is my first mod for anything written in Java!).
 
 Crazy how my combat cowardice got me this far.
-***
 
 ## Features
 
@@ -50,8 +48,6 @@ The amount of arrows that can be enchanted at once depends on the grand total of
 
 Grindstones can be used to remove enchantments from up to 64 arrows at a time with no loss or gain to the player. Potion tipping effects are retained.
 
-***
-
 ## Installation
 
 As of December 26, 2026, Fletching+ only works on Minecraft 26.3 and is Fabric-only. That being said, Fabric Loader 0.20.1 or newer and Java 25 or newer is required.
@@ -59,8 +55,6 @@ As of December 26, 2026, Fletching+ only works on Minecraft 26.3 and is Fabric-o
 [Fabric API](https://modrinth.com/mod/fabric-api) is the only dependency required to run this mod.
 
 Fletching+ supports singleplayer and dedicated Fabric servers, and in multiplayer it must be installed on both the server and every player’s client.
-
-***
 
 ## Contributions
 
@@ -77,8 +71,6 @@ If you wish to contribute code of any kind, you can fork this repository to prep
 
 Also use the Issues page to ask me for permission for anything beyond what Fletching+'s license currently allows.
 
-***
-
 ## Use of Artificial Intelligence
 
 Fletching+ was made with AI assistance.
@@ -94,17 +86,12 @@ For testing purposes, I reviewed the code and tested the mod in game, including 
 
 I understand parts of the code and I'm still learning. Bug reports and suggestions are definitely welcome as I'm more of a MATLAB and C++ coder.
 
-***
-
 ## License
 
 Fletching+ is distributed under the Fletching+
 Source-Available License 1.0. See [LICENSE](LICENSE)
 for the terms governing use, modification, and distribution.
 
-***
 ## Development
 
 See [DEVLOG.md](DEVLOG.md) for development history.
-
-***
