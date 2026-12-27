@@ -1,9 +1,14 @@
 {
 	"schemaVersion": 1,
-	"id": "fletching",
+	"id": "fletchingplus",
 	"version": "${version}",
 	"name": "Fletching+",
 	"description": "Gives the fletching table a practical purpose with improved arrow crafting, potion tipping, and eight arrow enchantments.",
+	"contact": {
+		"homepage": "https://github.com/julimari-c/FletchingPlus",
+		"issues": "https://github.com/julimari-c/FletchingPlus/issues",
+		"sources": "https://github.com/julimari-c/FletchingPlus"
+	},
 	"authors": [
 		"JüliMari"
 	],
