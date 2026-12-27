@@ -120,3 +120,39 @@ during testing. The identified limitations may be investigated
 in future development.
 
 No code changes were made.
+
+### Arrow+ Compatibility Testing
+
+Tested Fletching+ alongside [Arrow+](https://modrinth.com/mod/arrow-plus?version=26.3&loader=fabric) on Minecraft 26.3 with
+Fabric, focusing on custom ammunition, crafting recipes,
+projectile behavior, and inventory interactions.
+
+#### Successful Tests
+
+- Arrow+ crafting recipes remain functional through the
+  ordinary crafting table.
+- Fletching+ assembly remains restricted to flint, sticks,
+  and feathers, as intended.
+- Arrow+ projectiles retain their intended properties.
+- Fletching+ arrow enchantments remain functional.
+- Shift-clicking unsupported ammunition does not cause
+  item loss or duplication.
+
+#### Compatibility Limitations
+
+- Fletching+ does not support the assembly of modular
+  Arrow+ ammunition through its fletching table.
+- Custom Arrow+ ammunition is rejected by the Fletching+
+  tipping and enchanting interfaces, preventing unintended
+  item conversions or loss of custom properties.
+
+#### Conclusion
+
+Both mods coexist successfully without dedicated integration.
+All compatibility tests passed, and no item loss or ammunition
+duplication was observed.
+
+Support for custom ammunition may be considered in future
+development, if enough people want it!
+
+No code changes were necessary.
