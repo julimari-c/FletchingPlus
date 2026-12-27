@@ -156,3 +156,31 @@ Support for custom ammunition may be considered in future
 development, if enough people want it!
 
 No code changes were necessary.
+
+### Archery Revamped Compatibility Testing
+
+Tested Fletching+ alongside [Archery Revamped](https://modrinth.com/mod/archery-revamped/version/1.6.6) on Minecraft
+26.3 with Fabric.
+
+#### Observed Incompatibilities
+
+- The Fletching+ interface takes precedence over the
+  Archery Revamped fletching table interface.
+- Reclamation does not activate.
+- Incendiary does not activate.
+- No item loss was observed.
+
+Testing was discontinued after these incompatibilities
+were identified. Remaining enchantments and mechanics
+were not evaluated.
+
+#### Conclusion
+
+Fletching+ and Archery Revamped are incompatible in the
+tested configuration due to overlapping functionality.
+
+The underlying causes of the projectile enchantment
+failures have not been confirmed. Dedicated compatibility
+may be investigated in future development, once again, if enough people want it!
+
+No code changes were made.
