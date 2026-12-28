@@ -3,7 +3,7 @@
   <img src="src/main/resources/assets/fletching/icon.png" alt="Fletching+ icon" width="180">
 </p>
 
-# Fletching+: Expanding Minecraft Archery
+# Fletching+: Expanding Archery
 
 ## Introduction
 
