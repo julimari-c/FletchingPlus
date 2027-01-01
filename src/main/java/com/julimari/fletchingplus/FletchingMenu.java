@@ -192,7 +192,7 @@ public class FletchingMenu extends AbstractContainerMenu {
 
     private void addInput(SimpleContainer container, int index, int x, int y,
                           Predicate<ItemStack> accepts) {
-        addSlot(new Slot(container, index, x, y) {
+        addSlot(new Slot(container, index, x, y, Slot.Section.INPUT) {
             @Override
             public boolean isActive() {
                 return container == enchantInputs
@@ -214,7 +214,7 @@ public class FletchingMenu extends AbstractContainerMenu {
 
     private void addOutput(ResultContainer container, int x, int y,
                            boolean assembly) {
-        addSlot(new Slot(container, 0, x, y) {
+        addSlot(new Slot(container, 0, x, y, Slot.Section.RESULT) {
             @Override
             public boolean mayPlace(ItemStack stack) {
                 return false;
