@@ -50,8 +50,6 @@ Grindstones can be used to remove enchantments from up to 64 arrows at a time wi
 
 ## Installation
 
-## Installation
-
 As of January 1, 2027, Fletching+ supports Minecraft
 26.3, 26.4, and 26.4.1 (yay!) but remains Fabric-only.
 
@@ -120,6 +118,11 @@ See [DEVLOG.md](DEVLOG.md) for development history.
 
 ## Quick Compatibility List
 
+*The following compatibility results are based on testing
+conducted on Minecraft 26.3. These third-party mod
+combinations have not yet been independently retested
+on Minecraft 26.4 or 26.4.1.*
+
 - **JEI:** Compatible.
 - **Archers (RPG Series):** Compatible.
 - **Bows Are Better:** Compatible with minor enchantment conflicts.
@@ -127,8 +130,3 @@ See [DEVLOG.md](DEVLOG.md) for development history.
 - **Archery Revamped:** Incompatible.
 
 Feel free to check [DEVLOG.md](DEVLOG.md) if you would like to see how I conducted compatibility tests for each mod. Visit [Issues](https://github.com/julimari-c/FletchingPlus/issues) to request further testing or if you really want Fletching+ to be compatible with an incompatible mod!
-
-*The following compatibility results are based on testing
-conducted on Minecraft 26.3. These third-party mod
-combinations have not yet been independently retested
-on Minecraft 26.4 or 26.4.1.*
