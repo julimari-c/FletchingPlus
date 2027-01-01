@@ -62,6 +62,8 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
     private final ItemStack lingeringIcon =
             PotionContents.createItemStack(Items.LINGERING_POTION, Potions.WATER);
 
+    private int lastSlotPage = -1;
+
     public FletchingScreen(FletchingMenu menu, Inventory inventory,
                            Component title) {
         super(menu, inventory, title, FletchingMenu.WIDTH, FletchingMenu.HEIGHT);
@@ -70,8 +72,10 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics,
-                                  int mouseX, int mouseY, float delta) {
+    public void extractBackground(GuiGraphicsExtractor graphics) {
+        int mouseX = graphics.mouseX();
+        int mouseY = graphics.mouseY();
+
         int x = leftPos;
         int y = topPos;
 
@@ -154,6 +158,7 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
     protected void init() {
         String previousQuantity = quantityBox == null ? "1" : quantityBox.getValue();
         super.init();
+        lastSlotPage = menu.getPage();
         choiceButtons.clear();
 
         quantityBox = new EditBox(font, leftPos + 53, topPos + 84,
@@ -235,6 +240,13 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
             return;
         }
 
+        int currentPage = menu.getPage();
+
+        if (currentPage != lastSlotPage) {
+            updateSlotWidgets();
+            lastSlotPage = currentPage;
+        }
+
         boolean enchanting = isEnchantPage();
         int max = menu.getMaxEnchantable(selection);
         boolean levelMet = experienceLevel() >= FletchingMenu.REQUIRED_LEVEL;
@@ -250,12 +262,12 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
             normalizeQuantity(quantityBox.getValue());
         }
 
-        enchantButton.visible = enchanting;
+        enchantButton.setVisible(enchanting);
         enchantButton.active = enchanting && levelMet
                 && enteredQuantity() > 0 && enteredQuantity() <= max;
 
         for (ChoiceButton choice : choiceButtons) {
-            choice.visible = enchanting;
+            choice.setVisible(enchanting);
             choice.active = enchanting && levelMet
                     && menu.getMaxEnchantable(choice.choice) > 0;
         }
@@ -396,12 +408,11 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
         }
 
         @Override
-        protected void extractContents(GuiGraphicsExtractor g,
-                                       int mouseX, int mouseY, float delta) {
+        protected void extractContents(GuiGraphicsExtractor g) {
             int x = getX();
             int y = getY();
             boolean selected = choice == selection;
-            boolean highlight = active && isHoveredOrFocused();
+            boolean highlight = active && (isHovered() || isFocused());
 
             int fill = !active ? 0xFF4B4B4B
                     : selected ? 0xFF51425E : 0xFF39313F;
@@ -440,14 +451,13 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
         }
 
         @Override
-        protected void extractContents(GuiGraphicsExtractor g,
-                                       int mouseX, int mouseY, float delta) {
+        protected void extractContents(GuiGraphicsExtractor g) {
             int x = getX();
             int y = getY();
             g.fill(x, y, x + NAV_SIZE, y + NAV_SIZE,
-                    isHoveredOrFocused() ? 0xFF68616C : 0xFF515151);
+                    (isHovered() || isFocused()) ? 0xFF68616C : 0xFF515151);
             g.outline(x, y, NAV_SIZE, NAV_SIZE,
-                    isHoveredOrFocused() ? 0xFFD5C4E4 : 0xFF888888);
+                    (isHovered() || isFocused()) ? 0xFFD5C4E4 : 0xFF888888);
             g.fill(x + 1, y + NAV_SIZE - 2, x + NAV_SIZE - 1,
                     y + NAV_SIZE - 1, 0xFF252525);
             // The navigation icon deliberately remains full-color.
@@ -752,10 +762,11 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics,
-                                   int mouseX, int mouseY, float delta) {
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
+        int mouseX = graphics.mouseX();
+        int mouseY = graphics.mouseY();
         syncWidgets();
-        super.extractRenderState(graphics, mouseX, mouseY, delta);
+        super.extractRenderState(graphics);
 
         if (contains(leftPos + NAV_X, topPos + NAV_Y,
                 NAV_SIZE, NAV_SIZE, mouseX, mouseY)) {
@@ -819,11 +830,7 @@ public class FletchingScreen extends AbstractContainerScreen<FletchingMenu> {
     }
 
     @Override
-    protected void extractLabels(
-            GuiGraphicsExtractor graphics,
-            int mouseX,
-            int mouseY
-    ) {
+    protected void extractLabels(GuiGraphicsExtractor graphics) {
         graphics.text(
                 font,
                 (isEnchantPage() ? Component.translatable("gui.fletching.enchantment")
