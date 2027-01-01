@@ -50,11 +50,33 @@ Grindstones can be used to remove enchantments from up to 64 arrows at a time wi
 
 ## Installation
 
-As of December 26, 2026, Fletching+ only works on Minecraft 26.3 and is Fabric-only. That being said, Fabric Loader 0.20.1 or newer and Java 25 or newer is required.
+## Installation
 
-[Fabric API](https://modrinth.com/mod/fabric-api) is the only dependency required to run this mod.
+As of January 1, 2027, Fletching+ supports Minecraft
+26.3, 26.4, and 26.4.1 (yay!) but remains Fabric-only.
 
-Fletching+ supports singleplayer and dedicated Fabric servers, and in multiplayer it must be installed on both the server and every player’s client.
+You can download the appropriate build from the
+[Releases](https://github.com/julimari-c/FletchingPlus/releases) page!
+
+| Minecraft Version | Fletching+ Version |
+| --- | --- |
+| 26.3 | 1.0.0 |
+| 26.4 / 26.4.1 | 1.0.0+mc26.4 |
+
+Both builds retain the same gameplay features.
+Fabric Loader 0.20.1 or newer and Java 25 or newer
+are required.
+
+[Fabric API](https://modrinth.com/mod/fabric-api) is the
+only dependency required to run this mod. Make sure to
+install a version compatible with your Minecraft version.
+
+Fletching+ supports singleplayer and dedicated Fabric
+servers, and in multiplayer it must be installed on both
+the server and every player's client.
+
+See [DEVLOG.md](DEVLOG.md) for version-specific testing
+details and compatibility limitations.
 
 ## Contributions
 
@@ -105,3 +127,8 @@ See [DEVLOG.md](DEVLOG.md) for development history.
 - **Archery Revamped:** Incompatible.
 
 Feel free to check [DEVLOG.md](DEVLOG.md) if you would like to see how I conducted compatibility tests for each mod. Visit [Issues](https://github.com/julimari-c/FletchingPlus/issues) to request further testing or if you really want Fletching+ to be compatible with an incompatible mod!
+
+*The following compatibility results are based on testing
+conducted on Minecraft 26.3. These third-party mod
+combinations have not yet been independently retested
+on Minecraft 26.4 or 26.4.1.*

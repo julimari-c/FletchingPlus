@@ -256,3 +256,83 @@ Independent fletching table inventories will remain the intended behavior for ve
 During multiplayer combat demonstrations, poison-tipped arrows were found to be ineffective against several hostile mobs with inherent poison immunity, which is consistent with vanilla Minecraft and is not considered a defect in Fletching+.
 
 Introducing a balanced method for enchanted arrows to bypass certain potion immunities may be considered in a future update to further reward the player, though vanilla poison immunity will remain unchanged for version 1.0.0.
+
+## 2026-12-30–2027-01-01
+### Minecraft 26.4 and 26.4.1 Compatibility
+
+Ported Fletching+ to Minecraft 26.4.1 on a separate
+development branch, with backward compatibility for
+Minecraft 26.4.
+
+The mod retains its original 1.0.0 version number, with
+the Minecraft-specific build identifier +mc26.4.
+No new gameplay features or balancing changes were introduced.
+
+#### Technical Changes
+
+- Updated the development target to Minecraft 26.4.1
+  and Fabric API 0.170.1+26.4.1.
+- Updated mod metadata to explicitly support Minecraft
+  26.4 and 26.4.1.
+- Adapted custom inventory slots to the new Slot.Section
+  constructor requirement.
+- Migrated the fletching table screen registration to
+  Minecraft's new client registry system.
+- Updated GUI rendering method signatures to accommodate
+  changes to GuiGraphicsExtractor.
+- Adapted widget visibility and hover detection to the
+  updated client API.
+
+#### GUI Interaction Regression
+
+During testing, several enchantment selection buttons
+and the Enchant button became unresponsive or responded
+inconsistently after switching between interface pages.
+
+Minecraft 26.4 introduced a new SlotWidget system,
+requiring the slot widget configuration to be refreshed
+when the active page changes.
+
+Implemented page tracking and slot widget synchronization
+through updateSlotWidgets(). Button interaction, inventory
+management, and page transitions subsequently functioned
+as intended.
+
+No changes to the underlying enchantment mechanics were
+necessary.
+
+#### Regression Testing
+
+Minecraft 26.4.1 was extensively tested through the
+IntelliJ development environment.
+
+- GUI rendering and interface navigation were verified.
+- All eight arrow enchantments were successfully tested.
+- An initial concern regarding Wealthy's experience
+  reward was resolved through further testing.
+- Grindstone disenchantment was verified.
+
+The same compiled mod JAR was subsequently tested on
+Minecraft 26.4 through the official Minecraft Launcher
+and a separate dedicated Fabric server.
+
+Targeted regression testing confirmed that Infused
+functionality and grindstone disenchantment remained
+functional in both environments.
+
+#### Testing Limitations
+
+- Dedicated server testing was conducted on Minecraft
+  26.4, not independently on 26.4.1.
+- Third-party mod compatibility tests documented in
+  previous entries were conducted on Minecraft 26.3
+  and have not been repeated for this release.
+
+#### Conclusion
+
+Fletching+ successfully supports Minecraft 26.4 and
+26.4.1 using a single compiled JAR, while retaining
+the original gameplay functionality of version 1.0.0.
+
+The original Minecraft 26.3 release remains available
+as a separate build.
